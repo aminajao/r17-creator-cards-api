@@ -17,6 +17,10 @@ function appError(errorMessage, errorCode = 'ERR', options = {}) {
     error.details = options.details;
   }
 
+  if (options.appCode) {
+    error.appCode = options.appCode;
+  }
+
   throw error;
 }
 
